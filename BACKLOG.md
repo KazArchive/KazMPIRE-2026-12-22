@@ -14,7 +14,7 @@ This is a collection of research, earlier decisions, operating obligations and i
 
 ## Decisions and obligations to retain
 
-- **K7** covers production protection. Moving this record changes no branch rules.
+- **[K7](#k7)** covers production protection. Moving this record changes no branch rules.
 - **K119 and K165–K170** preserve approved birthday perks. The larger-group pass still depends on profitability and owner approval.
 - **K75, K76 and K105** retain Nearby Gems and Vouch. Their proposed mechanics remain open to review.
 - **K46, K61 and K171–K179** preserve the two-source migration and customer continuity requirements. No data transfer or cutover is authorised here.
@@ -22,9 +22,10 @@ This is a collection of research, earlier decisions, operating obligations and i
 
 ## Browse by topic
 
+[All archived issue titles](#previous-timeline-index)
+
 - [Original live application backlog](#original-live-application-backlog) covers all 25 sections from the private repository.
 - [Vouch research](#vouch-research) compares the reference product with the earlier ideas.
-
 
 - [Application, identity and access](#application-identity-and-access) (15)
 - [Delivery, migration and recovery](#delivery-migration-and-recovery) (14)
@@ -3161,6 +3162,8 @@ K179 · iamkazng · opened 2026-12-22 · open at capture · feature, ready-for-h
 
 ## Previous timeline index
 
+This historical checklist preserves the issue states at capture. Follow each K link for the full entry.
+
 <a id="k163"></a>
 
 ### K163 · KazMPIRE timeline · Map legacy work to GitHub dependencies
@@ -3178,213 +3181,213 @@ K163 · iamkazng · opened 2026-12-22 · completed · closed at capture · impro
 > **When something changes** · Check direct prerequisites and dependents, follow any further affected links, and record newly blocked, unblocked or obsolete work. Resolve outstanding decisions with a source. Keep private records out of public comments.
 >
 > ### Application, identity and access
-> - [ ] #1
-> - [ ] #2
-> - [ ] #3
-> - [ ] #4
-> - [ ] #5
-> - [ ] #16
-> - [ ] #38
-> - [ ] #57
-> - [ ] #63
-> - [ ] #64
-> - [ ] #127
-> - [ ] #134
-> - [ ] #152
-> - [ ] #154
-> - [ ] #162
+> - [ ] [K1](#k1) · Establish a reproducible KazMPIRE application build
+> - [ ] [K2](#k2) · Represent organisations, local time and money consistently
+> - [ ] [K3](#k3) · Navigate Outside, Circle and Pocket on mobile and desktop
+> - [ ] [K4](#k4) · Sign in by email and return to the interrupted task
+> - [ ] [K5](#k5) · Limit staff and partner actions by role and organisation
+> - [ ] [K16](#k16) · Respect guest consent and tracking preferences
+> - [ ] [K38](#k38) · Manage devices, account export and deletion
+> - [ ] [K57](#k57) · Check navigation, product vocabulary and local copy
+> - [ ] [K63](#k63) · Link phone and WhatsApp sign-in to existing bookings
+> - [ ] [K64](#k64) · Link Google and Apple sign-in without splitting accounts
+> - [ ] [K127](#k127) · Evaluate the Lagos streetscape and room navigation concepts
+> - [ ] [K134](#k134) · Review accessible controls outside checkout
+> - [ ] [K152](#k152) · Keep discovery usable on weak connections
+> - [ ] [K154](#k154) · Review delegated device access for trusted teams
+> - [ ] [K162](#k162) · Verify access, payment and guest-data boundaries before release
 >
 > ### Delivery, migration and recovery
-> - [ ] #6
-> - [x] #7
-> - [ ] #8
-> - [ ] #46
-> - [ ] #47
-> - [ ] #48
-> - [ ] #49
-> - [ ] #58
-> - [ ] #59
-> - [ ] #60
-> - [ ] #61
-> - [ ] #71
-> - [ ] #153
-> - [ ] #161
+> - [ ] [K6](#k6) · Isolate preview deployments and rehearse rollback
+> - [x] [K7](#k7) · Require owner-controlled promotion through pull requests
+> - [ ] [K8](#k8) · Skip deployment for documentation-only edits
+> - [ ] [K46](#k46) · Define the WordPress and live-site migration scope
+> - [ ] [K47](#k47) · Preserve public discovery links and search metadata
+> - [ ] [K48](#k48) · Bound catalogue, order and gate queries and clear expired records
+> - [ ] [K49](#k49) · Check issue dependencies and resume interrupted work
+> - [ ] [K58](#k58) · Prove data recovery and reversible schema changes
+> - [ ] [K59](#k59) · Keep cinema, meal and sponsored booking regression checks stable
+> - [ ] [K60](#k60) · Check continuity for existing social and booking journeys
+> - [ ] [K61](#k61) · Review evidence before switching the public application
+> - [ ] [K71](#k71) · Assess database growth against measured workloads
+> - [ ] [K153](#k153) · Evaluate staged launch readiness and recovery criteria
+> - [ ] [K161](#k161) · Keep preview validation and release evidence reproducible
 >
 > ### Outside, cinema and venue discovery
-> - [ ] #10
-> - [ ] #11
-> - [ ] #12
-> - [ ] #13
-> - [ ] #14
-> - [ ] #15
-> - [ ] #75
-> - [ ] #76
-> - [ ] #77
-> - [ ] #78
-> - [ ] #79
-> - [ ] #80
-> - [ ] #81
-> - [ ] #82
-> - [ ] #83
-> - [ ] #84
-> - [ ] #96
-> - [ ] #143
-> - [ ] #156
-> - [ ] #157
+> - [ ] [K10](#k10) · Show available Lagos outings and hide empty categories
+> - [ ] [K11](#k11) · Choose a film, cinema, date and screening
+> - [ ] [K12](#k12) · Separate Overnight Movies editions and their lineups
+> - [ ] [K13](#k13) · Search Lagos and resume browsing without losing filters
+> - [ ] [K14](#k14) · Browse the Lagos billboard and play trailers accessibly
+> - [ ] [K15](#k15) · Show local conditions without blocking discovery
+> - [ ] [K75](#k75) · Adapt venue, cinema and brand pages to their inventory
+> - [ ] [K76](#k76) · Find Nearby Gems by area, occasion and budget
+> - [ ] [K77](#k77) · Compare films and explore franchise watch orders
+> - [ ] [K78](#k78) · Review trailer metadata and recaps before publication
+> - [ ] [K79](#k79) · Offer spoiler-safe cinema and travel guidance
+> - [ ] [K80](#k80) · Accept verified cinema schedules directly
+> - [ ] [K81](#k81) · Open additional dates and halls based on demand
+> - [ ] [K82](#k82) · Run a ticket-holder film vote and pre-show games
+> - [ ] [K83](#k83) · Evaluate new outing formats and holiday schedules
+> - [ ] [K84](#k84) · Evaluate verified stays and overnight rest bundles
+> - [ ] [K96](#k96) · Assemble an outing before and after checkout
+> - [ ] [K143](#k143) · Assess parent-managed school excursions
+> - [ ] [K156](#k156) · Compare quiet seating, group zones and table availability
+> - [ ] [K157](#k157) · Collect interest in an unserved city
 >
 > ### Booking, settlement and refunds
-> - [ ] #17
-> - [ ] #18
-> - [ ] #19
-> - [ ] #20
-> - [ ] #26
-> - [ ] #27
-> - [ ] #28
-> - [ ] #29
-> - [ ] #30
-> - [ ] #35
-> - [ ] #43
-> - [ ] #86
-> - [ ] #100
-> - [ ] #135
-> - [ ] #139
-> - [ ] #140
-> - [ ] #141
-> - [ ] #160
+> - [ ] [K17](#k17) · Build a guest booking without a sign-in wall
+> - [ ] [K18](#k18) · Hold inventory once and recover an expired checkout
+> - [ ] [K19](#k19) · Confirm payment once across supported payment methods
+> - [ ] [K20](#k20) · Review manual orders, transfer approvals and reversals
+> - [ ] [K26](#k26) · Deliver receipts and track transactional message retries
+> - [ ] [K27](#k27) · Verify the complete payment, receipt and physical entry journey
+> - [ ] [K28](#k28) · Reserve an eligible outing and collect the remaining balance
+> - [ ] [K29](#k29) · Reconcile cancellations, late payments and refunds
+> - [ ] [K30](#k30) · Reconcile Reserve, refunds and offline entry with operations
+> - [ ] [K35](#k35) · Let a sponsor pay for another guest’s booking
+> - [ ] [K43](#k43) · Verify checkout with keyboards, assistive technology and mobile browsers
+> - [ ] [K86](#k86) · Evaluate consented checkout recovery messages
+> - [ ] [K100](#k100) · Review configurable fees, tax and settlement reporting
+> - [ ] [K135](#k135) · Follow a sponsor short link through a fresh browser
+> - [ ] [K139](#k139) · Offer released seats to the next eligible guest
+> - [ ] [K140](#k140) · Poll a group about dates before a multi-date booking
+> - [ ] [K141](#k141) · Help guests with transfers still pending at expiry
+> - [ ] [K160](#k160) · Compare scheduled pricing, group benefits and flexible passes
 >
 > ### Pocket, passes and account recovery
-> - [ ] #164
-> - [ ] #21
-> - [ ] #22
-> - [ ] #23
-> - [ ] #33
-> - [ ] #34
-> - [ ] #36
-> - [ ] #37
-> - [ ] #39
-> - [ ] #66
-> - [ ] #87
-> - [ ] #88
-> - [ ] #89
-> - [ ] #90
-> - [ ] #133
-> - [ ] #142
-> - [ ] #151
+> - [ ] [K164](#k164) · Pocket · Verify the complete guest and account journey
+> - [ ] [K21](#k21) · Issue one scannable pass per paid admission
+> - [ ] [K22](#k22) · Open purchased passes as a guest on the original device
+> - [ ] [K23](#k23) · Recover a booking on another device
+> - [ ] [K33](#k33) · Track orders through pending, paid and cancelled states
+> - [ ] [K34](#k34) · Share and claim individual passes safely
+> - [ ] [K36](#k36) · Track earned cashback without stacking incentives
+> - [ ] [K37](#k37) · Keep passes available after installation and loss of signal
+> - [ ] [K39](#k39) · Save outings and restore the selected date
+> - [ ] [K66](#k66) · Validate rotating pass protection with offline fallback
+> - [ ] [K87](#k87) · Evaluate date swaps and official pass re-release
+> - [ ] [K88](#k88) · Gift a pass without exposing other bookings
+> - [ ] [K89](#k89) · Compare stacked passes and a high-contrast scanner view
+> - [ ] [K90](#k90) · Build a personal arrival schedule with travel reminders
+> - [ ] [K133](#k133) · Reconcile failed signed-in wishlist changes
+> - [ ] [K142](#k142) · Compare cashback expiry, redemption and clawback rules
+> - [ ] [K151](#k151) · Offer a private suggestion box in Pocket
 >
 > ### Entry, food and fulfilment
-> - [ ] #24
-> - [ ] #25
-> - [ ] #31
-> - [ ] #32
-> - [ ] #91
-> - [ ] #92
-> - [ ] #98
-> - [ ] #101
-> - [ ] #117
-> - [ ] #137
-> - [ ] #138
-> - [ ] #158
+> - [ ] [K24](#k24) · Admit guests once with a restricted gate scanner
+> - [ ] [K25](#k25) · Reconcile offline admission across gate devices
+> - [ ] [K31](#k31) · Choose mixed meal quantities independently of ticket count
+> - [ ] [K32](#k32) · Separate entry, meal collection and refreshments
+> - [ ] [K91](#k91) · Coordinate advance meal preparation and arrival
+> - [ ] [K92](#k92) · Evaluate comfort packs, shuttles and celebration extras
+> - [ ] [K98](#k98) · Verify pickup and service completion separately from admission
+> - [ ] [K101](#k101) · Protect confirmed guests when capacity falls
+> - [ ] [K117](#k117) · Retain a verified attendance history for each guest
+> - [ ] [K137](#k137) · Reconcile offline door sales and outage holds
+> - [ ] [K138](#k138) · Track kitchen quantities, vendor stock and shift tasks
+> - [ ] [K158](#k158) · Evaluate transferring a meal separately from admission
 >
 > ### Guest help, communication and publishing
-> - [ ] #40
-> - [ ] #41
-> - [ ] #42
-> - [ ] #44
-> - [ ] #45
-> - [ ] #85
-> - [ ] #129
-> - [ ] #130
+> - [ ] [K40](#k40) · Route guest help requests to a staff inbox
+> - [ ] [K41](#k41) · Open Guest Guide without losing the booking
+> - [ ] [K42](#k42) · Publish guest-facing changes separately from release records
+> - [ ] [K44](#k44) · Collect waitlist interest and control launch visibility
+> - [ ] [K45](#k45) · Check invitation delivery and retry history
+> - [ ] [K85](#k85) · Notify guests about saved films and changed outings
+> - [ ] [K129](#k129) · Evaluate opt-in lifecycle campaigns and conversion reporting
+> - [ ] [K130](#k130) · Evaluate authorised listings and evergreen discovery pages
 >
 > ### Circle, hosting and trust
-> - [ ] #50
-> - [ ] #51
-> - [ ] #52
-> - [ ] #53
-> - [ ] #54
-> - [ ] #55
-> - [ ] #102
-> - [ ] #103
-> - [ ] #104
-> - [ ] #105
-> - [ ] #106
-> - [ ] #107
-> - [ ] #108
-> - [ ] #109
-> - [ ] #110
-> - [ ] #111
-> - [ ] #112
-> - [ ] #113
-> - [ ] #114
-> - [ ] #115
-> - [ ] #116
-> - [ ] #149
-> - [ ] #155
+> - [ ] [K50](#k50) · Create public or private Hangouts across several dates
+> - [ ] [K51](#k51) · Distinguish a free RSVP from ticketed Hangout admission
+> - [ ] [K52](#k52) · Resolve permanent host handles and individual invitation links
+> - [ ] [K53](#k53) · Keep My Circle connections separate from attendance
+> - [ ] [K54](#k54) · Attribute eligible Host-to-Earn bookings and reverse invalid earnings
+> - [ ] [K55](#k55) · Review and reconcile host payout requests
+> - [ ] [K102](#k102) · Simplify Hangout discovery and host setup
+> - [ ] [K103](#k103) · Delegate co-host duties and reuse recurring Hangout templates
+> - [ ] [K104](#k104) · Invite selected connections and share plans externally
+> - [ ] [K105](#k105) · Distinguish Vouch invitations from Sure Plug nominations
+> - [ ] [K106](#k106) · Preview profile visibility and optional stamps
+> - [ ] [K107](#k107) · Review community reports, appeals and disputed listings
+> - [ ] [K108](#k108) · Evaluate mutual introductions at an outing
+> - [ ] [K109](#k109) · Evaluate group travel and safe arrival check-ins
+> - [ ] [K110](#k110) · Explore moderated local discussions and reviews
+> - [ ] [K111](#k111) · Collect verified KazMPIRE Guide verdicts
+> - [ ] [K112](#k112) · Report current conditions at a venue
+> - [ ] [K113](#k113) · Explore quiet-hall pledges and discreet usher requests
+> - [ ] [K114](#k114) · Evaluate student offers, campus activities and cinema screenings
+> - [ ] [K115](#k115) · Keep community standing independent of paid membership
+> - [ ] [K116](#k116) · Evaluate referrals, vanity links and downloadable QR cards
+> - [ ] [K149](#k149) · Review verified volunteer work and local opportunities
+> - [ ] [K155](#k155) · Set time limits and consent rules for outing chats
 >
 > ### Pools, Offers, Prices and local commerce
-> - [ ] #56
-> - [ ] #72
-> - [ ] #73
-> - [ ] #74
-> - [ ] #93
-> - [ ] #94
-> - [ ] #95
-> - [ ] #97
-> - [ ] #99
-> - [ ] #144
-> - [ ] #145
+> - [ ] [K56](#k56) · Keep Pools interest distinct from a funded group order
+> - [ ] [K72](#k72) · Separate Offers and Prices early-access journeys
+> - [ ] [K73](#k73) · Publish local price references with freshness and evidence
+> - [ ] [K74](#k74) · Evaluate Payday deals and Sure Plug slots
+> - [ ] [K93](#k93) · Split a shared order among contributors
+> - [ ] [K94](#k94) · Turn a saved outing into a group gift
+> - [ ] [K95](#k95) · Unlock group deals at contribution thresholds
+> - [ ] [K97](#k97) · Offer venue stalls and fixed-price services
+> - [ ] [K99](#k99) · Evaluate group purchases of groceries and shared delivery
+> - [ ] [K144](#k144) · Evaluate all-or-nothing funding and sponsored admission
+> - [ ] [K145](#k145) · Explore event and wedding registries
 >
 > ### Celebrations and sharing
-> - [ ] #118
-> - [ ] #119
->   - [ ] #170
->   - [ ] #165
->   - [ ] #166
->   - [ ] #167
->   - [ ] #168
->   - [ ] #169
-> - [ ] #120
-> - [ ] #121
-> - [ ] #122
-> - [ ] #123
+> - [ ] [K118](#k118) · Evaluate collectible stubs, edition passports and streaks
+> - [ ] [K119](#k119) · Offer birthday celebrations and group perks
+>   - [ ] [K170](#k170) · Manage birthday opt-in and annual eligibility
+>   - [ ] [K165](#k165) · Create private birthday cards and Hangout invitations
+>   - [ ] [K166](#k166) · Share a birthday wishlist contribution link
+>   - [ ] [K167](#k167) · Redeem group birthday refreshments and optional cinema shoutouts
+>   - [ ] [K168](#k168) · Validate the group threshold for complimentary celebrant admission
+>   - [ ] [K169](#k169) · Apply an approved complimentary birthday pass threshold
+> - [ ] [K120](#k120) · Create privacy-safe story and square sharing templates
+> - [ ] [K121](#k121) · Calculate eligibility for monthly and annual activity recaps
+> - [ ] [K122](#k122) · Preview and share a private activity recap
+> - [ ] [K123](#k123) · Review morning-after photos and removal requests
 >
 > ### Backstage, brands and partners
-> - [ ] #9
-> - [ ] #62
-> - [ ] #65
-> - [ ] #124
-> - [ ] #125
-> - [ ] #126
-> - [ ] #128
-> - [ ] #136
-> - [ ] #146
-> - [ ] #147
-> - [ ] #148
-> - [ ] #150
-> - [ ] #159
+> - [ ] [K9](#k9) · Manage inventory and publishing in KazMPIRE Backstage
+> - [ ] [K62](#k62) · Prepare and review self-service Brand Studio placements
+> - [ ] [K65](#k65) · Give venue, host and brand teams scoped dashboards
+> - [ ] [K124](#k124) · Inspect billboard rotation and book a placement
+> - [ ] [K125](#k125) · Evaluate off-platform media placements and reseller flyers
+> - [ ] [K126](#k126) · Guide hosts through experience or service onboarding
+> - [ ] [K128](#k128) · Track source permissions and editorial terminology in Backstage
+> - [ ] [K136](#k136) · Measure weekly paid admissions consistently
+> - [ ] [K146](#k146) · Explore corporate bookings and private hall reservations
+> - [ ] [K147](#k147) · Test demand-led supplier requests and private partner broadcasts
+> - [ ] [K148](#k148) · Evaluate sponsored premieres and product sampling
+> - [ ] [K150](#k150) · Evaluate a white-label partner offering
+> - [ ] [K159](#k159) · Check per-experience settings across discovery and checkout
 >
 > ### Expansion and native passes
-> - [ ] #67
-> - [ ] #68
-> - [ ] #69
-> - [ ] #70
+> - [ ] [K67](#k67) · Support a second city and currency without changing Lagos bookings
+> - [ ] [K68](#k68) · Provide native mobile entry and booking parity
+> - [ ] [K69](#k69) · Add eligible passes to Apple Wallet
+> - [ ] [K70](#k70) · Add eligible passes to Google Wallet
 >
 > ### Recorded exclusions
-> - [x] #131
-> - [x] #132
+> - [x] [K131](#k131) · Preserve retired product directions and naming decisions
+> - [x] [K132](#k132) · Retire the purchase requirement for hosting public Hangouts
 >
 >
 > ### WordPress and live-site migration
 > Scope begins at #46. The live source cannot establish WordPress completeness. Both rehearsals must pass #178 before release review.
 >
-> - [ ] #171
-> - [ ] #172
-> - [ ] #173
-> - [ ] #174
-> - [ ] #175
-> - [ ] #176
-> - [ ] #177
-> - [ ] #178
-> - [ ] #179
+> - [ ] [K171](#k171) · Verify WordPress history from a private snapshot of the confirmed site
+> - [ ] [K172](#k172) · Map live KazMPIRE records and distinguish buyers from pass holders
+> - [ ] [K173](#k173) · Define how to reconcile WordPress and live identities
+> - [ ] [K174](#k174) · Preserve consent, opt-outs and deletion requests across both sources
+> - [ ] [K175](#k175) · Build a repeatable migration with a private reconciliation report
+> - [ ] [K176](#k176) · Rehearse importing WordPress accounts, orders and referrals
+> - [ ] [K177](#k177) · Rehearse retaining live bookings, pass ownership and account access
+> - [ ] [K178](#k178) · Reconcile both sources and rehearse rollback before cutover
+> - [ ] [K179](#k179) · Apply the approved migration and verify customer continuity
 
 **Comment by iamkazng · 2026-12-22T10:53:25Z**
 
@@ -3392,18 +3395,54 @@ K163 · iamkazng · opened 2026-12-22 · completed · closed at capture · impro
 
 ## Original live application backlog
 
-The following 25 sections preserve the legacy backlog at `af3df6b854fb66a35d04e387a6641dda7062413d`. The source is [KazArchive/kazmpire · BACKLOG.md](https://github.com/KazArchive/kazmpire/blob/af3df6b854fb66a35d04e387a6641dda7062413d/BACKLOG.md) (private). Contact details, internal locations and sensitive operational details have been omitted or summarised here. The original remains available to authorised readers.
+The following 25 sections cover the legacy backlog at `af3df6b854fb66a35d04e387a6641dda7062413d`. The source is [KazArchive/kazmpire · BACKLOG.md](https://github.com/KazArchive/kazmpire/blob/af3df6b854fb66a35d04e387a6641dda7062413d/BACKLOG.md) (private). Contact details, internal locations and sensitive operational details have been omitted or summarised here. The original remains available to authorised readers.
 
 Read these entries as historical proposals. Earlier names, prices, timings and eligibility rules may conflict with later decisions. Keep birthday perks, Nearby Gems and Vouch under their current names. References to issue numbers inside this section belong to the legacy application.
 
+This guide groups the earlier issue references by their cited source lines. A reference shows overlap, not approval.
+
+| Legacy section | Related records from the new project |
+| --- | --- |
+| [1. Navigation](#legacy-1) | [K3](#k3) |
+| [2. Roles and organisations](#legacy-2) | [K5](#k5), [K65](#k65), [K97](#k97), [K126](#k126) |
+| [3. Outside](#legacy-3) | [K10](#k10), [K72](#k72), [K73](#k73), [K74](#k74), [K76](#k76), [K83](#k83), [K84](#k84), [K114](#k114) |
+| [4. Circle](#legacy-4) | [K53](#k53), [K93](#k93), [K96](#k96), [K102](#k102), [K106](#k106), [K108](#k108), [K110](#k110) |
+| [5. Pocket](#legacy-5) | [K22](#k22), [K33](#k33), [K36](#k36), [K37](#k37), [K38](#k38), [K39](#k39), [K85](#k85), [K89](#k89), [K94](#k94) |
+| [6. Checkout and operations](#legacy-6) | [K31](#k31), [K65](#k65), [K67](#k67), [K87](#k87), [K88](#k88), [K90](#k90), [K91](#k91), [K105](#k105), [K115](#k115), [K157](#k157) |
+| [7. Pass sharing, group payments and Reserve](#legacy-7) | [K28](#k28), [K34](#k34), [K35](#k35), [K53](#k53), [K88](#k88), [K158](#k158) |
+| [8. Entry and collection codes](#legacy-8) | [K5](#k5), [K97](#k97), [K98](#k98) |
+| [9. Venue, cinema and brand pages](#legacy-9) | [K75](#k75) |
+| [10. Ratings, moderation and progression](#legacy-10) | [K36](#k36), [K100](#k100), [K107](#k107), [K111](#k111), [K115](#k115), [K116](#k116), [K149](#k149) |
+| [11. Experiments](#legacy-11) | [K83](#k83), [K87](#k87), [K109](#k109), [K123](#k123), [K153](#k153) |
+| [12. Notifications](#legacy-12) | [K26](#k26), [K85](#k85), [K129](#k129) |
+| [13. Offline use and launch readiness](#legacy-13) | [K10](#k10), [K25](#k25), [K37](#k37), [K44](#k44), [K153](#k153) |
+| [14. Share cards](#legacy-14) | [K120](#k120), [K121](#k121), [K123](#k123) |
+| [15. Exclusions](#legacy-15) | [K131](#k131) |
+| [16. Staff and partner workspaces](#legacy-16) | [K5](#k5), [K9](#k9), [K65](#k65) |
+| [17. Street layout and motion](#legacy-17) | [K3](#k3), [K127](#k127) |
+| [18. Film watch orders and messages](#legacy-18) | [K26](#k26), [K77](#k77), [K85](#k85), [K120](#k120), [K129](#k129) |
+| [19. Prototype findings](#legacy-19) | [K31](#k31), [K57](#k57), [K73](#k73), [K75](#k75), [K90](#k90), [K92](#k92), [K102](#k102), [K112](#k112), [K115](#k115), [K124](#k124), [K125](#k125), [K131](#k131) |
+| [20. Social and commercial rules](#legacy-20) | [K9](#k9), [K12](#k12), [K36](#k36), [K54](#k54), [K55](#k55), [K57](#k57), [K62](#k62), [K74](#k74), [K76](#k76), [K84](#k84), [K87](#k87), [K93](#k93), [K95](#k95), [K100](#k100), [K104](#k104), [K107](#k107), [K108](#k108), [K110](#k110), [K111](#k111), [K149](#k149), [K159](#k159) |
+| [21. Vouch, outings and operations](#legacy-21) | [K21](#k21), [K24](#k24), [K25](#k25), [K32](#k32), [K96](#k96), [K98](#k98), [K105](#k105), [K111](#k111), [K125](#k125), [K136](#k136) |
+| [22. Earlier research](#legacy-22) | [K9](#k9), [K17](#k17), [K18](#k18), [K22](#k22), [K46](#k46), [K47](#k47), [K52](#k52), [K62](#k62), [K76](#k76), [K77](#k77), [K85](#k85), [K86](#k86), [K89](#k89), [K91](#k91), [K92](#k92), [K124](#k124), [K128](#k128), [K159](#k159) |
+| [23. Discovery, social, commerce and design research](#legacy-23) | [K3](#k3), [K9](#k9), [K10](#k10), [K15](#k15), [K17](#k17), [K21](#k21), [K22](#k22), [K24](#k24), [K25](#k25), [K28](#k28), [K32](#k32), [K33](#k33), [K36](#k36), [K54](#k54), [K57](#k57), [K58](#k58), [K72](#k72), [K76](#k76), [K77](#k77), [K78](#k78), [K79](#k79), [K80](#k80), [K81](#k81), [K82](#k82), [K83](#k83), [K84](#k84), [K85](#k85), [K89](#k89), [K90](#k90), [K91](#k91), [K92](#k92), [K93](#k93), [K94](#k94), [K95](#k95), [K96](#k96), [K97](#k97), [K98](#k98), [K99](#k99), [K100](#k100), [K101](#k101), [K103](#k103), [K106](#k106), [K107](#k107), [K108](#k108), [K109](#k109), [K110](#k110), [K111](#k111), [K112](#k112), [K113](#k113), [K114](#k114), [K116](#k116), [K117](#k117), [K118](#k118), [K119](#k119), [K120](#k120), [K121](#k121), [K122](#k122), [K123](#k123), [K124](#k124), [K125](#k125), [K126](#k126), [K127](#k127), [K128](#k128), [K129](#k129), [K130](#k130), [K132](#k132), [K137](#k137), [K138](#k138), [K139](#k139), [K140](#k140), [K141](#k141), [K142](#k142), [K143](#k143), [K144](#k144), [K145](#k145), [K146](#k146), [K147](#k147), [K148](#k148), [K149](#k149), [K150](#k150), [K151](#k151), [K152](#k152), [K153](#k153), [K154](#k154), [K155](#k155), [K156](#k156), [K157](#k157), [K160](#k160) |
+| [24. WordPress migration and previous audits](#legacy-24) | [K12](#k12), [K28](#k28), [K34](#k34), [K46](#k46), [K47](#k47), [K54](#k54), [K55](#k55), [K74](#k74), [K77](#k77), [K84](#k84), [K91](#k91), [K100](#k100), [K129](#k129), [K130](#k130) |
+| [25. Copy and usability](#legacy-25) | [K12](#k12), [K52](#k52), [K72](#k72), [K73](#k73), [K102](#k102) |
+
+<a id="legacy-1"></a>
+
 ### Legacy 1. Global Chrome & Navigation Candidates
 - *(Graduated to `DECISIONS.md` §A7 & built in `F-01`: Floating Frosted Top Header and 3-Tab Floating Frosted Bottom Dock.)*
+
+<a id="legacy-2"></a>
 
 ### Legacy 2. Role & Entity Model Candidates
 - **Experience Creators / Hosts:** Individuals, brands, or KazMPIRE (`By KazMPIRE` / `KazMPIRE Original`) organizing and putting out experiences.
 - **Host Venues:** Physical locations (cinemas, lounges, beaches, shortlets, galleries) with verified trading name, geo-coordinates, and venue confirmation status.
 - **Hangout Hosts:** Users who start group coordination rooms in `Circle` (Social Hangout or Host-to-Earn Hangout, in-person or remote).
 - **Event Vendors & Crew / Stalls / Brand Page:** Vendors + technical Crew hired for events; paid virtual or on-site Stalls; universal Brand Page managed in Brand Studio.
+
+<a id="legacy-3"></a>
 
 ### Legacy 3. `Outside` Sub-Tab Candidates
 - Highlights already curates discovery across categories. See release notes (legacy document).
@@ -3415,11 +3454,15 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 - **Prices:** Neutral reference lookup for Lagos outing & everyday/market prices (item/unit, range, market/location, timestamp + crowd-verified "Still accurate?" updates).
 - **Supporting Discovery Mechanics:** `Nearby` & `Nearby Gems` (landmark/bus stop, spend tier, best time to go).
 
+<a id="legacy-4"></a>
+
 ### Legacy 4. `Circle` Sub-Tab Candidates
 - **Hangouts:** Group coordination rooms (`Public | Private` + `Mine`, occasion chips), `Who to Go Out With / Match Me`, `Build Your Outing` (`+ Before | + During | + After`). *(Cold-start fix: auto-seed from real ticket buyers post-checkout.)*
 - **Pools:** Buyer-side shared carts/splits (split-bill, bulk/group deals, wishlist/gift pools, shared logistics) with countdown rules and no stored fiat float.
 - **My Circle:** Private, ad-free connection feed (pass claims/purchases, opt-in check-in status, light hangout/gist updates). *(NDPA fix: default check-in sharing to opt-in.)*
 - **Tribe:** Topic/corridor discussions & Gists (including post-rating takes/reviews), Bridge Rule, natural reactions.
+
+<a id="legacy-5"></a>
 
 ### Legacy 5. `Pocket` Sub-Tab Candidates
 
@@ -3430,6 +3473,8 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 - **Rewards:** Non-withdrawable Cashback (90d expiry, 24h post-event unlock) + withdrawable Earnings (24h post-event unlock via Paystack Transfers ledger). No stored fiat wallet, no billboards.
 - **Account:** Profile details, notifications, settings, session/logout controls.
 
+<a id="legacy-6"></a>
+
 ### Legacy 6. Checkout, Ops & Deferred Candidates
 - **Meal substitutions:** Review disclosure before purchase and the treatment of price differences at collection. Payment methods follow DECISIONS §A15 (legacy document). Meal prices come from the active catalog.
 - **Staff access.** Compare a dedicated operations workspace with the existing role-based access model. Verify each role sees only its permitted work.
@@ -3437,19 +3482,27 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 
 ---
 
+<a id="legacy-7"></a>
+
 ### Legacy 7. Pass Sharing, Group Payments & Reserve Mechanics (Unapproved Candidates)
 - **Share Pass:** Review whether meal packs can be split separately from eligible passes without creating duplicate collection rights.
 - **Pay For Me:** Evaluate optional Circle membership after sponsorship with explicit consent. Existing sponsored payments leave passes with the buyer.
 - For Reserve eligibility, recall and refunds, see DECISIONS §A14 (legacy document). Verify settlement separately before making customer promises.
 
+<a id="legacy-8"></a>
+
 ### Legacy 8. Check-In / Handoff Codes & Portal Isolation (Unapproved Candidates)
 - **Pickup OTP:** Consider a separate four-digit code for outside-gate, non-food handoffs after check-in. Entry and meal collection already use separate codes.
 - **Portal Role Isolation:** Public Guest vs. Staff Gate Scanner (zero financial visibility) vs. Super Admin using one-time PIN code login.
+
+<a id="legacy-9"></a>
 
 ### Legacy 9. Entity Detail Pages & Adaptive Catalogs (Unapproved Candidates)
 - **Venue Page:** `Experiences | Offers | Rental | Gems`.
 - **Cinema Page:** `Showtimes | Hall Rental | Nearby | Gems`.
 - **Brand Page (Adaptive Catalog):** Dynamically adapts to `Menu`, `Services`, `Items`, or `Experiences & Spaces`, with optional physical address for mobile/service brands and `Venue Confirmed ✓` gating.
+
+<a id="legacy-10"></a>
 
 ### Legacy 10. Ratings, Moderation, Progression & Share Cards (Unapproved Candidates)
 - **4-Choice KazMPIRE Guide Scale:** `Not Worth It` (with issue chips) · `Worth the Stop` · `Worth the Traffic` · `Worth the Whole Day` (`New on KazMPIRE` badge until 5+ verified ratings).
@@ -3457,15 +3510,21 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 - **Progression & Referrals:** 3 isolated progression tracks — **`Rank`** (`Standing`, never purchasable), **`Membership`** (`Pass Tier / Studio Plan`), and **`Tracks`** (`KazMPIRE Track`: `Event Volunteer / Check-In Marshal` → `Campus / Area Lead` → `City / Ops Associate` → `Core KazMPIRE Team`). `Give ₦500, Get ₦500` referral mechanics on a friend's first `₦10,000+` paid Pass (non-stacking with `3+` ticket Hangout payouts; DB-configured amounts), and 10 shareable 9:16 / 1:1 cards (with default PII, code, and Naira-balance masking).
 - **Tax & PSP Guardrails:** Closed-loop non-withdrawable Cashback vs. Earnings settlement via licensed PSPs, plus **7.5% VAT on service fees** (DB-configured tax rate for multi-country portability).
 
+<a id="legacy-11"></a>
+
 ### Legacy 11. Later-Phase / Open Experimental Candidates
 - **Secret Location Reveal (`T-2h`)**, **Official Re-Drop**, **Safe Exit ("I Made It Home")**, **6 AM Morning-After Photo Drop**, **Wave 1 / Wave 2 / Wave 3** rollout cadence.
 
 ---
 
+<a id="legacy-12"></a>
+
 ### Legacy 12. Lifecycle Notifications & Dual Senders (Unapproved Candidates)
 - *(Dual senders + SES v2 graduated to `DECISIONS.md` §A13 & built in `F-07`; social/commercial lifecycle triggers `S-xx`/`C-xx`/`G-01` remain unapproved.)*
 - **Transactional email.** Keep authentication, booking, payment and fulfilment messages separate from optional campaigns.
 - **Social and commercial messages.** Review sender identity, consent, unsubscribe handling and delivery records separately for each purpose.
+
+<a id="legacy-13"></a>
 
 ### Legacy 13. Offline Resilience, Zero Ghost Shells & 3-Wave Readiness Gates (Unapproved Candidates)
 - **Offline Attendant Receipt Mirror:** Keeps pass/receipt views and check-ins resilient on weak mobile connections; deduplicates/syncs events on reconnect.
@@ -3474,6 +3533,8 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
   - *Wave 1:* Overnight Movies, Daytime Showtimes, Trailers, and seeded Hangouts.
   - *Wave 2:* Check-in scans + 24h post-event unlock of 2 Payday Sales slots + Sure Plug unlock.
   - *Wave 3:* Public Payday Sales showcase once `10–15+` verified offers are queued.
+
+<a id="legacy-14"></a>
 
 ### Legacy 14. 10 Viral Cultural Share Cards (`9:16` Story + `1:1` Square, `@vouchtag` Attribution)
 1. `"I'm Outside"` perforated Pass stub *(private check-in QR stripped)*
@@ -3487,10 +3548,14 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 9. `KazMPIRE Guide` street verdict quote card
 10. Monthly `"Outside Wrapped"` / Standing card *(+ 6 AM morning-after photo drop with NDPA opt-out/removal)*
 
+<a id="legacy-15"></a>
+
 ### Legacy 15. Explicitly Rejected / Excluded Items
 - *(Moved to permanent law in `DECISIONS.md` §A11 — Single Home Per Concern.)*
 
 ---
+
+<a id="legacy-16"></a>
 
 ### Legacy 16. Multi-Role Admin, Team Ops & Partner Workspace (Unapproved Candidate)
 - **Need:** Separate control surfaces for: (1) Founder Super Admin, (2) Internal KazMPIRE Team (granular roles: Ops, Support, Finance, Gate Staff), (3) Experience Hosts (manage events & attendees/guests), (4) Host Venues, and (5) Payday Sales Merchants / Stalls.
@@ -3500,6 +3565,8 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
     2. **External Partner Workspace (`partner workspace` — e.g. *KazMPIRE Studio*):** One adaptive workspace for Hosts, Venues, Payday Merchants, and Brands — sidebar/modules adapt dynamically based on `organizationType` + capabilities.
 
 ---
+
+<a id="legacy-17"></a>
 
 ### Legacy 17. Spatial "Road / Boulevard" Layout, Parallax & 3-Room Metaphor (Unapproved Candidate)
 - **Concept:** "The Empire of Every City" — scrolling through `Outside` feels like walking/driving down a clean city avenue/boulevard, where the side margins ("Roadsides") create native, non-intrusive inventory for rented **Billboards** and **Roadside Stalls** (referencing `_archive/builds/Kazmpireroad-main`, `KazmpireGoogleKazspired-main`, and `KazmpireGoogle-main`).
@@ -3516,12 +3583,16 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 
 ---
 
+<a id="legacy-18"></a>
+
 ### Legacy 18. Watch Orders, WhatsApp/Email Lifecycles & Viral Cultural Moments (Unapproved Candidates)
 - **Watch Orders (Movie Social Hook):** Curated franchise/marathon viewing sequences (e.g., *Release Order* vs. *Chronological Order* vs. *"Watch Before Avengers: Doomsday"*) with progress checklists, runtimes, Overnight Movies tie-ins, and shareable progress cards.
 - **WhatsApp & Email Notification Lifecycles:** Triggered lifecycle messaging across booking confirmation, T-24h / T-2h countdowns, `Doors Open` live alerts, 24h Pending Payment reminders, post-event 24h unlock alerts, and NDPA-compliant opt-out controls.
 - **Lagos-Life Viral Cultural Share Moments:** Relatable, culturally resonant shareable moments/cards designed for organic WhatsApp Status, IG Stories, and X virality (expanding on Section 14).
 
 ---
+
+<a id="legacy-19"></a>
 
 ### Legacy 19. Findings from an earlier product prototype
 - **"Stay or Run" Live Venue Health Pulse (Cinema/Venue Detail):** Crowd-sourced 2-hour check-in verdict (*"Stay. The place is behaving · 100%"*) with 4 Lagos-native signals: **AC** (`Just right`), **Light** (`Gen steady`), **Sound & Screen** (`Clear`), and **Queue** (`11 mins`).
@@ -3538,6 +3609,8 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 - *(Excluded per Section 15: `Kpoints` appeared in the prototype's Pocket tab and was intentionally not imported.)*
 
 ---
+
+<a id="legacy-20"></a>
 
 ### Legacy 20. Granular Mechanics & Figures from `App Social Feature Design` Chat (Unapproved Candidates)
 - **Host-to-Earn Retroactive Hangout Ladder:** *(Graduated & locked in `DECISIONS.md` §A14: `3–10 = ₦500` → `41+ cap = ₦1,500/ticket`; `Social Hangout` follows direct `1%` cashback rules.)*
@@ -3559,6 +3632,8 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 - *(Quarantined / Unapproved variants noted: `Guest Services`, `Opportunities`, `Anywork`, `At the Door Right Now`.)*
 
 ---
+
+<a id="legacy-21"></a>
 
 ### Legacy 21. Net-New Gems from Turns 1–330 of `App Social Feature Design` (Unapproved Candidates)
 - **Offline `Ad Marketplace` (Off-Platform Media Buying):** Physical billboards/LEDs, print, radio/TV, BRT/transit, and influencer placements with upfront rate cards, **LASAA** structure permit & **ARCON** creative vetting badges, lead-time tags (`24–48h Print`, `7–14d Physical`), **Proof-of-Placement (PoP)** photo/tear-sheet verification before payout release, and auto-generated trackable KazMPIRE QR / short links.
@@ -3582,6 +3657,8 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 
 ---
 
+<a id="legacy-22"></a>
+
 ### Legacy 22. Net-New Gems from `_archive/`, Machine & Past Audits (Unapproved Candidates)
 - **Canonical Glossary & Admin Glossary Tab (`GL-01`–`GL-28`):** Maintain a living vocabulary registry (filtered against Section 15 exclusions) surfaced in an Admin `Glossary` tab.
 - **Discovery & Movie Social (`01_instacritic_audit.md`):**
@@ -3602,6 +3679,8 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
   - **Cross-Device Ad/Stall Parity (`GL-14`)**, **Daypart/Weather Ad Targeting**, **Cascade Disable** on per-Experience Admin toggles, **`Park, Never Delete` (`GL-19`)**, and **`bachs.io`** future `PaymentProvider` target.
 
 ---
+
+<a id="legacy-23"></a>
 
 ### Legacy 23. Consolidated Net-New Candidates from Full Machine, Cloud, Lovable & AI Studio Scans (Unapproved)
 > Historical research consolidated from earlier product experiments. These alternatives require review against later decisions.
@@ -3681,6 +3760,8 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 
 ---
 
+<a id="legacy-24"></a>
+
 ### Legacy 24. Net-New Findings from `_archive/research-and-audits/` & Live WordPress Audit (Unapproved Candidates)
 
 #### 24A. Net-New Research Gems (`_archive/research-and-audits/`)
@@ -3700,6 +3781,8 @@ Read these entries as historical proposals. Earlier names, prices, timings and e
 - **Affiliate continuity.** Reconcile historical host handles, attributed orders, opt-ins and payout obligations. Preserve valid referrals and reconcile conflicts privately. Follow K46 and K171 through K179.
 - **Legacy reconciliation:** Verify order dispositions, contact consent and affiliate settlement in the restricted operational systems. Keep identities, payment amounts and analytics identifiers out of planning documents. Track verification in [#30](https://github.com/iamkazng/kazmpire/issues/30).
 - **Legacy marketing proposals:** Verify current inclusions before considering any old ticket promises. Evaluate consent and opt-outs before reminders or abandoned-checkout follow-ups.
+
+<a id="legacy-25"></a>
 
 ### Legacy 25. Post-Launch Copy & UX Polish (Logged Dec 15, 2026)
 - **Overnight Movies Detail Drawer Description:** Temporarily removed the old "Doors open..." description paragraph from `CatalogDetailDrawer` ahead of `v1.0.0` launch; revisit post-launch with a concise, conversion-first 2-line version.
